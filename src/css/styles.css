@@ -281,9 +281,6 @@
   .w-max {
     width: max-content;
   }
-  .max-w-7xl {
-    max-width: var(--container-7xl);
-  }
   .max-w-\[140\] {
     max-width: 140;
   }
@@ -334,9 +331,6 @@
       margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
       margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
     }
-  }
-  .overflow-hidden {
-    overflow: hidden;
   }
   .rounded-full {
     border-radius: calc(infinity * 1px);
@@ -632,6 +626,21 @@
       display: block;
     }
   }
+}
+.wrapper {
+  margin-inline: auto;
+  width: 90%;
+  max-width: var(--container-7xl);
+  overflow: hidden;
+}
+.button {
+  display: block;
+  width: max-content;
+  border-radius: calc(infinity * 1px);
+  background-color: var(--color-orange-400);
+  padding-inline: calc(var(--spacing) * 12);
+  padding-block: calc(var(--spacing) * 4);
+  color: var(--color-gray-50);
 }
 @property --tw-translate-x {
   syntax: "*";
