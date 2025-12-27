@@ -260,6 +260,9 @@
   .w-1\/3 {
     width: calc(1/3 * 100%);
   }
+  .w-4\/5 {
+    width: calc(4/5 * 100%);
+  }
   .w-6 {
     width: calc(var(--spacing) * 6);
   }
@@ -287,6 +290,12 @@
   .max-w-lg {
     max-width: var(--container-lg);
   }
+  .min-w-\[50px\] {
+    min-width: 50px;
+  }
+  .min-w-\[100px\] {
+    min-width: 100px;
+  }
   .flex-1 {
     flex: 1;
   }
@@ -300,6 +309,12 @@
   .cursor-pointer {
     cursor: pointer;
   }
+  .grid-cols-\[max-content_max-content\] {
+    grid-template-columns: max-content max-content;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
   .items-center {
     align-items: center;
   }
@@ -308,6 +323,9 @@
   }
   .justify-items-center {
     justify-items: center;
+  }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
   }
   .gap-6 {
     gap: calc(var(--spacing) * 6);
@@ -331,6 +349,9 @@
       margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
       margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
     }
+  }
+  .gap-y-4 {
+    row-gap: calc(var(--spacing) * 4);
   }
   .rounded-full {
     border-radius: calc(infinity * 1px);
@@ -395,6 +416,9 @@
   }
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
+  }
+  .px-8 {
+    padding-inline: calc(var(--spacing) * 8);
   }
   .px-12 {
     padding-inline: calc(var(--spacing) * 12);
@@ -493,6 +517,18 @@
     transition-property: transform, translate, scale, rotate;
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
     transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .\[grid-area\:form\] {
+    grid-area: form;
+  }
+  .\[grid-area\:logo\] {
+    grid-area: logo;
+  }
+  .\[grid-area\:navigation\] {
+    grid-area: navigation;
+  }
+  .\[grid-area\:social-media\] {
+    grid-area: social-media;
   }
   .peer-checked\:translate-x-0 {
     &:is(:where(.peer):checked ~ *) {
@@ -641,6 +677,12 @@
   padding-inline: calc(var(--spacing) * 12);
   padding-block: calc(var(--spacing) * 4);
   color: var(--color-gray-50);
+}
+.footer-area {
+  grid-template-areas: "form" "navigation" "social-media" "logo" "copyright";
+}
+.footer-area-md {
+  grid-template-areas: "logo         navigation    form" "social-media navegation    copyright";
 }
 @property --tw-translate-x {
   syntax: "*";

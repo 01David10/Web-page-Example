@@ -190,14 +190,14 @@
       </section>
     </main>
 
-    <footer>
-      <section class="bg-blue-950">
-        <form>
-          <input type="email" placeholder="Updates in your email" />
-          <input type="submit" value="GO" />
+    <footer class="bg-blue-950 py-24">
+      <section class="wrapper grid gap-12 justify-items-center footer-area md:footer-area-md">
+        <form class="flex gap-4 min-w-[100px] w-full [grid-area:form]">
+          <input type="email" placeholder="Updates in your inbox..." class="flex-1 min-w-[50px] rounded-full px-4 bg-orange-50"/>
+          <input type="submit" value="GO" class="py-3 px-8 rounded-full bg-orange-400 text-white"/>
         </form>
 
-        <nav>
+        <nav class="grid grid-cols-[max-content_max-content] gap-y-4 justify-between text-white w-4/5 [grid-area:navigation]">
           <a href="#">Home</a>
           <a href="#">Pricing</a>
           <a href="#">Product</a>
@@ -207,7 +207,7 @@
           <a href="#">Privacy Policy</a>
         </nav>
 
-        <div>
+        <div class="flex flex-wrap gap-4 justify-between w-full [grid-area:social-media]">
           <a href="">
             <img src="./images/icon-facebook.svg" class="w-8" />
           </a>
@@ -224,10 +224,12 @@
             <img src="./images/icon-instagram.svg" class="w-8" />
           </a>
         </div>
-        <a href="">
+
+        <a href="" class="[grid-area:logo]">
           <img src="./images/logo-white.svg" alt="Logo" class="w-32" />
         </a>
-        <p>Copyright 2020. All rights Reserved</p>
+
+        <p class="text-gray-50 text-center [grid-area-copyright]">Copyright 2020. All rights Reserved</p>
       </section>
     </footer>
   </body>

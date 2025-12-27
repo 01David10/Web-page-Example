@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap');
 @import "tailwindcss";
 
+/* @theme */
 @theme {
     --font-vietnam: "Be Vietnam Pro", sans-serif;
     /* Primary */
@@ -11,10 +12,28 @@
     --color-orange-50: hsl(13, 100%, 96%);
     --color-gray-50: hsl(0, 0%, 98%);
 }
+
+/* @apply */
 .wrapper{
     @apply w-[90%] mx-auto overflow-hidden max-w-7xl;
 }
 
 .button{
     @apply bg-orange-400 text-gray-50 block w-max py-4 px-12 rounded-full;
+}
+
+/* selector de clase con atributo normal de CSS (grid-template-areas no esta dispinible en TailWind) */
+.footer-area{
+    grid-template-areas:
+    "form"
+    "navigation"
+    "social-media"
+    "logo"
+    "copyright";
+}
+
+.footer-area-md {
+    grid-template-areas:
+    "logo         navigation    form"
+    "social-media navegation    copyright";
 }
