@@ -312,6 +312,9 @@
   .max-w-\[140\] {
     max-width: 140;
   }
+  .max-w-\[140px\] {
+    max-width: 140px;
+  }
   .max-w-lg {
     max-width: var(--container-lg);
   }
