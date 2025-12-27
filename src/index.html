@@ -28,7 +28,7 @@
         ></label>
 
         <div
-          class="fixed inset-0 bg-gradient-to-b from-white/70 to-black/30 translate-x-full peer-checked:translate-x-0 transition-transform md:static md:bg-none md:translate-x-0"
+          class="fixed inset-0 bg-gradient-to-b from-white/70 to-black/70 translate-x-full peer-checked:translate-x-0 transition-transform z-40 md:static md:bg-none md:translate-x-0"
         >
           <ul
             class="absolute inset-x-0 top-24 p-12 bg-white w-[90%] mx-auto rounded-md h-max text-center grid gap-6 font-bold text-blue-950 shadow-2xl md:w-max md:bg-transparent md:p-0 md:grid-flow-col md:static"
@@ -73,6 +73,10 @@
         </article>
       </section>
     </header>
+
+    <figure class="absolute inset-0 overflow-hidden pointer-events-none">
+      <img src="./images/bg-tablet-pattern.svg" class="absolute w-full -z-10 -top-24 -right-1/4 max-w-2xl">
+    </figure>
 
     <main>
       <section
@@ -191,13 +195,13 @@
     </main>
 
     <footer class="bg-blue-950 py-24">
-      <section class="wrapper grid gap-12 justify-items-center footer-area footer-area-md">
+      <section class="wrapper grid gap-12 justify-items-center footer-area footer-area-md md:grid-cols-3 md:justify-items-stretch">
         <form class="flex gap-4 min-w-[100px] w-full [grid-area:form]">
-          <input type="email" placeholder="Updates in your inbox..." class="flex-1 min-w-[50px] rounded-full px-4 bg-orange-50"/>
+          <input type="email" placeholder="Updates in your inbox..." class="flex-1 min-w-[50px] rounded-full px-4 bg-white text-black"/>
           <input type="submit" value="GO" class="py-3 px-8 rounded-full bg-orange-400 text-white"/>
         </form>
 
-        <nav class="grid grid-cols-[max-content_max-content] gap-y-4 justify-between text-white w-4/5 [grid-area:navigation]">
+        <nav class="grid grid-cols-[max-content_max-content] gap-y-4 justify-between text-white w-4/5 [grid-area:navigation] md:w-full">
           <a href="#">Home</a>
           <a href="#">Pricing</a>
           <a href="#">Product</a>
@@ -229,7 +233,7 @@
           <img src="./images/logo-white.svg" alt="Logo" class="w-32" />
         </a>
 
-        <p class="text-gray-500 text-center [grid-area:copyright]">Copyright 2020. All rights Reserved</p>
+        <p class="text-gray-500 text-center [grid-area:copyright] md:text-right">Copyright 2020. All rights Reserved</p>
       </section>
     </footer>
   </body>
